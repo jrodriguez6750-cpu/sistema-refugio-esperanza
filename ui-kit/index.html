@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biblioteca de componentes UI de Refugio Esperanza">
+    <title>Design System | Refugio Esperanza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <div class="contenedor encabezado-contenido">
+            <div class="marca">
+                <span class="marca-icono">🐾</span>
+                <div>
+                    <h1>Refugio Esperanza</h1>
+                    <p>Biblioteca de componentes UI</p>
+                </div>
+            </div>
+            <span class="version">Design System v1.0</span>
+        </div>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="introduccion">
+            <span class="etiqueta-seccion">SISTEMA DE DISEÑO</span>
+            <h2>Componentes reutilizables</h2>
+            <p>
+                Esta biblioteca reúne los estilos visuales utilizados
+                para mantener una apariencia clara, organizada y uniforme
+                en el sistema de rescate y adopción de animales.
+            </p>
+        </section>
+
+        <section class="seccion" id="colores">
+            <h2>01. Paleta de colores</h2>
+            <p class="descripcion">
+                Colores principales que representan la identidad visual
+                de Refugio Esperanza.
+            </p>
+
+            <div class="rejilla-colores">
+                <div class="color-item">
+                    <div class="muestra-color color-primario"></div>
+                    <strong>Primario</strong>
+                    <span>#256D5A</span>
+                </div>
+                <div class="color-item">
+                    <div class="muestra-color color-secundario"></div>
+                    <strong>Secundario</strong>
+                    <span>#E8A44A</span>
+                </div>
+                <div class="color-item">
+                    <div class="muestra-color color-exito"></div>
+                    <strong>Éxito</strong>
+                    <span>#25845B</span>
+                </div>
+                <div class="color-item">
+                    <div class="muestra-color color-error"></div>
+                    <strong>Error</strong>
+                    <span>#C94747</span>
+                </div>
+                <div class="color-item">
+                    <div class="muestra-color color-advertencia"></div>
+                    <strong>Advertencia</strong>
+                    <span>#D99A24</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>02. Tipografía</h2>
+            <p class="descripcion">
+                Estilos de texto para organizar la información.
+            </p>
+
+            <div class="muestra-tipografia">
+                <h1>Encabezado principal H1</h1>
+                <h2>Encabezado secundario H2</h2>
+                <h3>Encabezado de sección H3</h3>
+                <p>
+                    Este es un párrafo de ejemplo para mostrar
+                    la tipografía utilizada en el sistema.
+                </p>
+                <small>Texto auxiliar y aclaraciones.</small>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>03. Botones</h2>
+            <p class="descripcion">
+                Botones reutilizables para ejecutar diferentes acciones.
+                Prueba colocando el cursor sobre ellos y usando el teclado.
+            </p>
+
+            <div class="grupo-componentes">
+                <button type="button" class="btn btn-primario">
+                    Registrar rescate
+                </button>
+                <button type="button" class="btn btn-secundario">
+                    Ver información
+                </button>
+                <button type="button" class="btn btn-peligro">
+                    Eliminar registro
+                </button>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>04. Formularios</h2>
+            <p class="descripcion">
+                Campos de entrada y listas desplegables con etiquetas.
+            </p>
+
+            <form class="formulario">
+                <div class="campo">
+                    <label for="nombre">Nombre del animal</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Ej. Luna"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="categoria">Tipo de animal</label>
+                    <select id="categoria" name="categoria" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="perro">Perro</option>
+                        <option value="gato">Gato</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="descripcion">Descripción</label>
+                    <textarea
+                        id="descripcion"
+                        name="descripcion"
+                        rows="3"
+                        placeholder="Describa brevemente al animal..."
+                    ></textarea>
+                </div>
+
+                <button type="button" class="btn btn-primario">
+                    Ejemplo de formulario
+                </button>
+            </form>
+        </section>
+
+        <section class="seccion">
+            <h2>05. Tarjetas de animales</h2>
+            <p class="descripcion">
+                Ejemplo de tarjetas para presentar animales rescatados.
+            </p>
+
+            <div class="rejilla-tarjetas">
+                <article class="tarjeta">
+                    <div class="tarjeta-icono">🐶</div>
+                    <div class="tarjeta-contenido">
+                        <span class="insignia insignia-alta">Urgencia alta</span>
+                        <h3>Max</h3>
+                        <p>Perro rescatado que necesita atención y un hogar.</p>
+                        <button type="button" class="btn btn-primario btn-pequeno">
+                            Ver detalles
+                        </button>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-icono">🐱</div>
+                    <div class="tarjeta-contenido">
+                        <span class="insignia insignia-media">Urgencia media</span>
+                        <h3>Luna</h3>
+                        <p>Gatita en recuperación que busca una familia.</p>
+                        <button type="button" class="btn btn-primario btn-pequeno">
+                            Ver detalles
+                        </button>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-icono">🐕</div>
+                    <div class="tarjeta-contenido">
+                        <span class="insignia insignia-baja">Urgencia baja</span>
+                        <h3>Rocky</h3>
+                        <p>Animal rescatado que espera ser adoptado.</p>
+                        <button type="button" class="btn btn-primario btn-pequeno">
+                            Ver detalles
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>06. Alertas del sistema</h2>
+            <p class="descripcion">
+                Mensajes visuales para informar al usuario sobre diferentes situaciones.
+            </p>
+
+            <div class="alerta alerta-exito">
+                <strong>Éxito:</strong> El registro se realizó correctamente.
+            </div>
+            <div class="alerta alerta-error">
+                <strong>Error:</strong> No se pudo completar la operación.
+            </div>
+            <div class="alerta alerta-advertencia">
+                <strong>Atención:</strong> Revise la información ingresada.
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>07. Estados y etiquetas</h2>
+            <p class="descripcion">
+                Identificadores visuales para mostrar el estado de los registros.
+            </p>
+
+            <div class="grupo-componentes">
+                <span class="insignia insignia-alta">Alta</span>
+                <span class="insignia insignia-media">Media</span>
+                <span class="insignia insignia-baja">Baja</span>
+                <span class="insignia insignia-exito">Adoptado</span>
+                <span class="insignia insignia-neutra">En revisión</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <p>Refugio Esperanza | Design System v1.0</p>
+        <p>Biblioteca de componentes para el sistema de rescate y adopción.</p>
+    </footer>
+
+</body>
+</html>
