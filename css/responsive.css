@@ -1,0 +1,245 @@
+
+/* =====================================================
+   RESPONSIVE DESIGN - REFUGIO ESPERANZA
+   Actividad 6 - Diseño adaptable
+   ===================================================== */
+
+/* Estilos generales */
+body {
+    overflow-x: hidden;
+}
+
+.contenedor {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+}
+
+/* Encabezado y navegación */
+header {
+    background-color: var(--color-primario);
+    color: white;
+    padding: 20px 4%;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+header p {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    background-color: var(--color-primario-oscuro);
+}
+
+/* Contenido principal */
+main {
+    width: min(1100px, 92%);
+    margin: 30px auto;
+}
+
+main section {
+    margin-bottom: 25px;
+}
+
+/* Tarjetas y artículos */
+main section article {
+    background-color: white;
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-medio);
+    padding: 18px;
+    margin-bottom: 15px;
+    box-shadow: var(--sombra-suave);
+}
+
+/* Formularios */
+form {
+    width: 100%;
+    max-width: 700px;
+}
+
+fieldset {
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-medio);
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+input,
+select,
+textarea {
+    max-width: 100%;
+}
+
+/* Tablas adaptables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid var(--color-borde);
+    text-align: left;
+}
+
+th {
+    background-color: var(--color-primario);
+    color: white;
+}
+
+/* Pie de página */
+footer {
+    margin-top: 40px;
+    padding: 25px;
+    text-align: center;
+    background-color: var(--color-primario-oscuro);
+    color: white;
+}
+
+footer p {
+    color: white;
+}
+
+/* Adaptación para tabletas */
+@media (max-width: 768px) {
+    main {
+        width: 94%;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    main section article {
+        padding: 15px;
+    }
+}
+
+/* Adaptación para celulares */
+@media (max-width: 560px) {
+    header {
+        padding: 18px 4%;
+    }
+
+    header img {
+        max-width: 85px;
+        height: auto;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    nav a {
+        display: block;
+        width: 100%;
+    }
+
+    main {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    main h2 {
+        font-size: 21px;
+    }
+
+    fieldset {
+        padding: 12px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    th,
+    td {
+        padding: 9px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+
+    footer {
+        padding: 20px 12px;
+    }
+}
+
+/* Respeto al movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto;
+        transition: none;
+    }
+}
+/* =====================================================
+   DISTRIBUCIÓN DE TARJETAS CON CSS GRID
+   ===================================================== */
+
+/* Resumen del refugio y proceso de atención */
+main section:nth-of-type(2),
+main section:nth-of-type(3) {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+/* Los títulos ocupan todo el ancho */
+main section:nth-of-type(2) h2,
+main section:nth-of-type(3) h2 {
+    grid-column: 1 / -1;
+}
+
+/* Tarjetas sin márgenes adicionales */
+main section:nth-of-type(2) article,
+main section:nth-of-type(3) article {
+    margin-bottom: 0;
+}
+
+/* Adaptación para tabletas */
+@media (max-width: 768px) {
+    main section:nth-of-type(2),
+    main section:nth-of-type(3) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Adaptación para celulares */
+@media (max-width: 560px) {
+    main section:nth-of-type(2),
+    main section:nth-of-type(3) {
+        grid-template-columns: 1fr;
+    }
+}
